@@ -1,7 +1,18 @@
 {
   "addons": {
     "course-submissions@cccs-tools.invalid": {
-      "updates": []
+      "updates": [
+        {
+          "version": "2.1.1",
+          "update_link": "https://github.com/JustinPack/brightspace-course-submissions-updates/releases/download/v2.1.1/course-submissions-2.1.1.xpi",
+          "update_hash": "sha256:ab06a431d10fba3beaa0a178daf80446f79d2cfc06f608e83c1488fe28239cec",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
     }
   }
 }
